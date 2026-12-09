@@ -17,10 +17,10 @@ body { margin: 0; line-height: 1.6; }
 .hero {
   position: relative;
   overflow: hidden;
-  min-height: 88vh;
+  min-height: 75vh;
   display: flex;
   flex-direction: column;
-  padding: 1.5rem clamp(1.25rem, 5vw, 4rem) 4rem;
+  padding: 1.5rem clamp(1.25rem, 5vw, 4rem) 8rem;
   color: #fff;
   background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 55%, var(--green) 130%);
 }
@@ -115,3 +115,25 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0 0 2rem; letter-spacing: -.
   color: var(--muted);
   font-size: .9rem;
 }
+
+.photo {
+  position: relative;
+  z-index: 2;
+  max-width: 68rem;
+  margin: -5rem auto 0;
+  padding: 0 clamp(1.25rem, 5vw, 2rem);
+}
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+.photo figcaption {
+  margin-top: .75rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: .95rem;
+}
+.section-after-photo { padding-top: 3.5rem; }
