@@ -343,3 +343,10 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0 0 2rem; letter-spacing: -.
 .cookie-actions .button { margin-top: 0; }
 .button-ghost { background: transparent; color: var(--red-dark); border: 2px solid #e4ddd3; font: inherit; font-weight: 700; cursor: pointer; }
 .footer a { color: inherit; }
+
+/* Inhoud uit Pages CMS */
+.groups .age { font-weight: 400; color: var(--muted); font-size: .9em; }
+.albums { list-style: none; padding: 0; display: grid; gap: .75rem; }
+.albums li { background: #fff; border-radius: 14px; padding: 1rem 1.25rem; box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 14px rgba(0,0,0,.06); }
+.albums a { font-weight: 700; }
+.albums .age { display: block; color: var(--muted); font-size: .9rem; }

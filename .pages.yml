@@ -1,0 +1,106 @@
+# Pages CMS: welke teksten de leiding kan aanpassen.
+# Elke pagina leest haar teksten uit een JSON-bestand (zie content.js).
+
+content:
+  - name: home
+    label: Home
+    type: file
+    path: content/home.json
+    icon: Home01
+    operations: false
+    fields:
+      - name: intro
+        label: Tekst onder de titel
+        type: text
+
+  - name: over-ons
+    label: Over ons
+    type: file
+    path: content/over-ons.json
+    icon: UserGroup
+    operations: false
+    fields:
+      - name: intro
+        label: Tekst onder de titel
+        type: text
+      - name: lokaal
+        label: Ons lokaal
+        description: Het adres staat apart op de pagina.
+        type: rich-text
+        options:
+          format: html
+      - name: afdelingen
+        label: Afdelingen
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{naam}'
+        fields:
+          - name: naam
+            label: Naam
+            type: string
+            required: true
+          - name: leeftijd
+            label: Leeftijd of leerjaar
+            description: Bijvoorbeeld "6 tot 8 jaar" of "1ste en 2de leerjaar". Mag leeg blijven.
+            type: string
+      - name: wanneer
+        label: Wanneer is er Chiro?
+        type: rich-text
+        options:
+          format: html
+      - name: inschrijven
+        label: Inschrijven
+        type: rich-text
+        options:
+          format: html
+
+  - name: verhuur
+    label: Verhuur
+    type: file
+    path: content/verhuur.json
+    icon: Home11
+    operations: false
+    fields:
+      - name: intro
+        label: Tekst onder de titel
+        type: text
+      - name: tekst
+        label: Info over de verhuur
+        description: Prijzen, voorwaarden, wat er in het lokaal is, ...
+        type: rich-text
+        options:
+          format: html
+      - name: email
+        label: E-mailadres voor verhuur
+        type: string
+
+  - name: fotos
+    label: Foto's
+    type: file
+    path: fotos/albums.json
+    icon: Image01
+    operations: false
+    fields:
+      - name: albums
+        label: Fotoalbums
+        description: Deze lijst is alleen zichtbaar na het wachtwoord op de fotopagina.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{titel}'
+        fields:
+          - name: titel
+            label: Titel
+            type: string
+            required: true
+          - name: datum
+            label: Datum
+            type: date
+          - name: link
+            label: Link naar het album
+            description: Bijvoorbeeld een gedeelde Google Foto's-link.
+            type: string
+            required: true
