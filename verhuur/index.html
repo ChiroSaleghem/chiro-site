@@ -12,8 +12,9 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b3261e'/><text x='50' y='70' font-size='60' font-family='Arial,sans-serif' font-weight='800' text-anchor='middle' fill='white'>C</text></svg>">
   <link rel="stylesheet" href="/style.css">
   <script src="/menu.js" defer></script>
+  <script src="/content.js" defer></script>
 </head>
-<body>
+<body data-content="/content/verhuur.json">
   <header class="hero hero-small">
     <div class="blob blob-1" aria-hidden="true"></div>
     <div class="blob blob-2" aria-hidden="true"></div>
@@ -32,16 +33,14 @@
     <div class="hero-content">
       <p class="eyebrow">Verhuur</p>
       <h1>Ons lokaal huren</h1>
-      <p class="lead">Op zoek naar een plek voor je activiteit of weekend? Ons lokaal is te huur.</p>
+      <p class="lead" data-cms="intro">Op zoek naar een plek voor je activiteit of weekend? Ons lokaal is te huur.</p>
     </div>
   </header>
 
   <main class="section">
     <div class="prose">
-      <!-- TODO: prijzen, voorwaarden en aanvraagformulier toevoegen -->
-      <p class="todo">voorwaarden en een aanvraagformulier volgen binnenkort. 
-        
-        U kan ons bereiken op Verhuur.chirosaleghem@gmail.com</p>
+      <div data-cms="tekst" data-cms-type="html"><p>Voorwaarden en een aanvraagformulier volgen binnenkort.</p></div>
+      <p>U kan ons bereiken op <span data-cms="email" data-cms-type="email"><a href="mailto:Verhuur.chirosaleghem@gmail.com">Verhuur.chirosaleghem@gmail.com</a></span></p>
     </div>
   </main>
 

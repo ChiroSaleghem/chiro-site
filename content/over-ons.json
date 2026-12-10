@@ -1,0 +1,14 @@
+{
+  "intro": "Chiro is een jeugdbeweging voor kinderen en jongeren. Bij ons kan je spelen, ravotten en vrienden maken.",
+  "lokaal": "<p>Ons lokaal ligt in het Leo Vercruyssen park.</p>",
+  "afdelingen": [
+    { "naam": "Bibipers", "leeftijd": "" },
+    { "naam": "Speelclub", "leeftijd": "" },
+    { "naam": "Rakwi's", "leeftijd": "" },
+    { "naam": "Tito's", "leeftijd": "" },
+    { "naam": "Keti's", "leeftijd": "" },
+    { "naam": "Aspi's", "leeftijd": "" }
+  ],
+  "wanneer": "<p>Dag en uren volgen binnenkort.</p>",
+  "inschrijven": "<p>Inschrijven en betalen gebeurt via Twizzit.</p>"
+}

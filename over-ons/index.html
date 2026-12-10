@@ -12,8 +12,9 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b3261e'/><text x='50' y='70' font-size='60' font-family='Arial,sans-serif' font-weight='800' text-anchor='middle' fill='white'>C</text></svg>">
   <link rel="stylesheet" href="/style.css">
   <script src="/menu.js" defer></script>
+  <script src="/content.js" defer></script>
 </head>
-<body>
+<body data-content="/content/over-ons.json">
   <header class="hero hero-small">
     <div class="blob blob-1" aria-hidden="true"></div>
     <div class="blob blob-2" aria-hidden="true"></div>
@@ -32,20 +33,19 @@
     <div class="hero-content">
       <p class="eyebrow">Over ons</p>
       <h1>Wie zijn we?</h1>
-      <p class="lead">Chiro is een jeugdbeweging voor kinderen en jongeren. Bij ons kan je spelen, ravotten en vrienden maken.</p>
+      <p class="lead" data-cms="intro">Chiro is een jeugdbeweging voor kinderen en jongeren. Bij ons kan je spelen, ravotten en vrienden maken.</p>
     </div>
   </header>
 
   <main class="section">
     <div class="prose">
       <h2>Ons lokaal</h2>
-      <p>Ons lokaal ligt in het Leo Vercruyssen park.</p>
+      <div data-cms="lokaal" data-cms-type="html"><p>Ons lokaal ligt in het Leo Vercruyssen park.</p></div>
       <p class="address">Meerdonkdorp 16<br>9170 Meerdonk<br>
         <a href="https://www.openstreetmap.org/search?query=Meerdonkdorp%2016%2C%209170%20Meerdonk" rel="noopener">Bekijk op de kaart</a></p>
 
       <h2>Afdelingen</h2>
-      <!-- TODO: leeftijden per afdeling invullen -->
-      <ul class="groups">
+      <ul class="groups" data-cms-list="afdelingen">
         <li>Bibipers</li>
         <li>Speelclub</li>
         <li>Rakwi's</li>
@@ -55,11 +55,10 @@
       </ul>
 
       <h2>Wanneer is er Chiro?</h2>
-      <!-- TODO: dag en uren invullen -->
-      <p class="todo">Dag en uren volgen binnenkort.</p>
+      <div data-cms="wanneer" data-cms-type="html"><p>Dag en uren volgen binnenkort.</p></div>
 
       <h2>Inschrijven</h2>
-      <p>Inschrijven en betalen gebeurt via Twizzit.</p>
+      <div data-cms="inschrijven" data-cms-type="html"><p>Inschrijven en betalen gebeurt via Twizzit.</p></div>
     </div>
   </main>
 
