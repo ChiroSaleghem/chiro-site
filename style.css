@@ -45,7 +45,82 @@ body { margin: 0; line-height: 1.6; }
 }
 
 .nav, .hero-content { position: relative; z-index: 1; }
-.logo { font-size: 1.05rem; letter-spacing: .02em; }
+
+/* Navigatie */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.logo { font-size: 1.05rem; letter-spacing: .02em; color: #fff; text-decoration: none; }
+.menu {
+  display: flex;
+  gap: .25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu a {
+  display: block;
+  padding: .45rem .9rem;
+  border-radius: 999px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background .2s;
+}
+.menu a:hover, .menu a:focus-visible { background: rgba(255,255,255,.15); }
+.menu a[aria-current="page"] { background: #fff; color: var(--red-dark); }
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: rgba(255,255,255,.15);
+  cursor: pointer;
+}
+.bars, .bars::before, .bars::after {
+  display: block;
+  width: 20px;
+  height: 2px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 2px;
+  position: relative;
+  transition: transform .2s, opacity .2s;
+}
+.bars::before, .bars::after { content: ""; position: absolute; left: 0; }
+.bars::before { top: -6px; }
+.bars::after { top: 6px; }
+.nav.open .bars { background: transparent; }
+.nav.open .bars::before { transform: translateY(6px) rotate(45deg); }
+.nav.open .bars::after { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 720px) {
+  .menu-toggle { display: block; }
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: .5rem;
+    border-radius: 16px;
+    background: rgba(0,0,0,.2);
+    backdrop-filter: blur(8px);
+  }
+  .nav.open .menu { display: flex; }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 
 .hero-content {
   margin: auto 0;
@@ -137,3 +212,70 @@ h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0 0 2rem; letter-spacing: -.
   font-size: .95rem;
 }
 .section-after-photo { padding-top: 3.5rem; }
+
+
+/* Kleinere hero voor subpagina's */
+.hero-small { min-height: 0; padding-bottom: 4rem; }
+.hero-small .hero-content { padding-top: 4rem; }
+.hero-small h1 { font-size: clamp(2.2rem, 6vw, 4rem); }
+
+/* Kaarten als link */
+.card-link { display: block; color: inherit; text-decoration: none; }
+.card-link:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+
+/* Tekstpagina's */
+.prose { max-width: 44rem; }
+.prose h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); margin: 2.5rem 0 .5rem; color: var(--red); }
+.prose h2:first-child { margin-top: 0; }
+.prose a { color: var(--red); }
+.todo { color: var(--muted); font-style: italic; }
+
+.button-red { background: var(--red); color: #fff; border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+
+/* Wachtwoordpagina foto's */
+.login-body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--red) 0%, var(--red-dark) 55%, var(--green) 130%);
+}
+.login-card {
+  width: 100%;
+  max-width: 26rem;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 2rem;
+  box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+.login-card h1 { font-size: 2.2rem; color: var(--red); margin: .5rem 0; }
+.login-card label { display: block; font-weight: 700; margin-bottom: .35rem; }
+.login-card input {
+  width: 100%;
+  padding: .8rem 1rem;
+  font: inherit;
+  border: 2px solid #e4ddd3;
+  border-radius: 12px;
+}
+.login-card input:focus { outline: none; border-color: var(--red); }
+.login-back { color: var(--muted); text-decoration: none; font-size: .9rem; }
+.login-error { color: var(--red); font-weight: 600; margin: .5rem 0 0; }
+
+.address { font-style: normal; }
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+.groups li {
+  padding: .5rem 1rem;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 14px rgba(0,0,0,.06);
+  font-weight: 700;
+  color: var(--red-dark);
+}
+.footer p { margin: .25rem 0; }

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /fotos/
+
+Sitemap: https://www.chirosaleghem.be/sitemap.xml

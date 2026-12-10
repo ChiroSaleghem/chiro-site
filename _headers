@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/lokaal.jpg
+  Cache-Control: public, max-age=604800
+
+/style.css
+  Cache-Control: public, max-age=3600
+
+/menu.js
+  Cache-Control: public, max-age=3600
