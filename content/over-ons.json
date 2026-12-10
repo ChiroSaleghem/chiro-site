@@ -2,13 +2,28 @@
   "intro": "Chiro is een jeugdbeweging voor kinderen en jongeren. Bij ons kan je spelen, ravotten en vrienden maken.",
   "lokaal": "<p>Ons lokaal ligt in het Leo Vercruyssen park.</p>",
   "afdelingen": [
-    { "naam": "Bibipers", "leeftijd": "" },
-    { "naam": "Speelclub", "leeftijd": "" },
-    { "naam": "Rakwi's", "leeftijd": "" },
-    { "naam": "Tito's", "leeftijd": "" },
-    { "naam": "Keti's", "leeftijd": "" },
-    { "naam": "Aspi's", "leeftijd": "" }
+    {
+      "naam": "Bibipers",
+      "leeftijd": "Eerste en tweede leerjaar/ 6 tot 8 jaar."
+    },
+    {
+      "naam": "Speelclub",
+      "leeftijd": "Derde en vierde leerjaar/ 8 tot 10 jaar"
+    },
+    {
+      "naam": "Rakwi's",
+      "leeftijd": "Vijfde en Zesde leerjaar/ 10 tot 12 jaae"
+    },
+    {
+      "naam": "Tito's"
+    },
+    {
+      "naam": "Keti's"
+    },
+    {
+      "naam": "Aspi's"
+    }
   ],
-  "wanneer": "<p>Dag en uren volgen binnenkort.</p>",
-  "inschrijven": "<p>Inschrijven en betalen gebeurt via Twizzit.</p>"
+  "wanneer": "<p>Elke zondag staan we paraat voor een namiddag vol spel en plezier van <strong>14u00 tot 17u00</strong>. Vanaf <strong>14u45</strong> is er toezicht voorzien door onze leiding.</p><p>Tijdens de schoolvakanties nemen we even pauze en gaat de Chiro niet door. Zijn er andere uitzonderingen of speciale activiteiten? Houd dan zeker onze sociale media in de gaten!</p>",
+  "inschrijven": "<p>Elk kind mag <strong>3 keer per jaar gratis komen proberen</strong> om de sfeer op te snuiven. Overtuigd? Dan kost een inschrijving <strong>€35 per kind</strong> voor een heel werkjaar. In dit bedrag zit de verzekering inbegrepen en gebruiken we dit om doorheen het jaar verschillende leuke activiteiten te organiseren.</p><p>Wil je je kind graag inschrijven? Spreek onze leiding gerust even aan <strong>voor of na de Chiro</strong>!</p>"
 }
