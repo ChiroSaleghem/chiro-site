@@ -12,3 +12,6 @@
 
 /menu.js
   Cache-Control: public, max-age=3600
+
+/socials.js
+  Cache-Control: public, max-age=3600
