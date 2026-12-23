@@ -1,6 +1,15 @@
 # Pages CMS: welke teksten de leiding kan aanpassen.
 # Elke pagina leest haar teksten uit een JSON-bestand (zie content.js).
 
+# Foto's die de leiding uploadt (banner, leiding) komen in de map /media.
+# Niet in /fotos: die map zit achter het wachtwoord.
+media:
+  input: media
+  output: /media
+  categories: [image]
+  rename: safe
+  maxsize: 2MB
+
 content:
   - name: home
     label: Home
@@ -12,6 +21,27 @@ content:
       - name: intro
         label: Tekst onder de titel
         type: text
+      - name: trooper
+        label: Link naar onze Trooper-pagina
+        description: Bv. https://www.trooper.be/... Leeg = het Trooper-blok op de homepagina blijft verborgen.
+        type: string
+      - name: trooper_tekst
+        label: Tekst bij Trooper
+        type: text
+      - name: banner
+        label: Bannerfoto's
+        description: Wisselen elke 6 seconden bovenaan de homepagina. Liggende foto's werken het best. Maak ze eerst kleiner (ongeveer 1600 px breed, onder 400 KB), bv. met squoosh.app. Geen herkenbare kinderen zonder toestemming van de ouders.
+        type: object
+        list:
+          max: 8
+          collapsible:
+            collapsed: true
+            summary: '{foto}'
+        fields:
+          - name: foto
+            label: Foto
+            type: image
+            required: true
 
   - name: over-ons
     label: Over ons
@@ -45,6 +75,30 @@ content:
             label: Leeftijd of leerjaar
             description: Bijvoorbeeld "6 tot 8 jaar" of "1ste en 2de leerjaar". Mag leeg blijven.
             type: string
+          - name: email
+            label: E-mailadres van de afdeling
+            description: Bv. bibipers@chirosaleghem.be. In ImprovMX stuur je dit adres door naar de leiding van dit jaar. Leeg = geen mailknop.
+            type: string
+          - name: leiders
+            label: Leiding
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{naam}'
+            fields:
+              - name: naam
+                label: Naam
+                type: string
+                required: true
+              - name: rol
+                label: Extra (mag leeg)
+                description: Bv. "hoofdleiding" of "eerstejaars". Komt klein onder de naam.
+                type: string
+              - name: foto
+                label: Foto
+                description: Vierkante foto van het gezicht, ongeveer 400 x 400 px. Zonder foto tonen we de initialen.
+                type: image
       - name: wanneer
         label: Wanneer is er Chiro?
         type: rich-text
@@ -74,7 +128,82 @@ content:
           format: html
       - name: email
         label: E-mailadres voor verhuur
+        description: Hier komen de aanvragen van het formulier toe.
         type: string
+      - name: prijzen
+        label: Praktisch (prijs, waarborg, afval, uren)
+        description: "Deze pagina is openbaar: geen rekeningnummer, gsm-nummers of vriendenprijzen."
+        type: rich-text
+        options:
+          format: html
+      - name: regels
+        label: Huisregels
+        type: rich-text
+        options:
+          format: html
+      - name: kerncijfers
+        label: Kerncijfers
+        description: Grote cijfers bovenaan, bv. "40" + "slaapplaatsen" of "80" + "personen overdag".
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{waarde} {label}'
+        fields:
+          - name: waarde
+            label: Cijfer
+            type: string
+            required: true
+          - name: label
+            label: Uitleg
+            type: string
+      - name: faciliteiten
+        label: Wat is er aanwezig?
+        description: Eén ding per regel, bv. "Keuken met fornuis en koelkast" of "Toiletten en douches".
+        type: string
+        list: true
+      - name: buurt
+        label: In de buurt
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{naam}'
+        fields:
+          - name: naam
+            label: Naam
+            type: string
+            required: true
+          - name: afstand
+            label: Afstand of ligging
+            description: Bv. "5 min fietsen". Mag leeg blijven.
+            type: string
+          - name: uitleg
+            label: Korte uitleg
+            type: text
+          - name: link
+            label: Link (https://...)
+            type: string
+      - name: bezet
+        label: Bezette periodes (agenda)
+        description: Deze dagen staan rood in de agenda. Voor één dag vul je "Tot" niet in. Dit bestand is openbaar, zet er dus geen namen of telefoonnummers in.
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{van} tot {tot}'
+        fields:
+          - name: van
+            label: Van
+            type: date
+            required: true
+          - name: tot
+            label: Tot en met
+            type: date
+          - name: notitie
+            label: Notitie (niet zichtbaar op de site)
+            description: Bv. "Chiroweekend" of "verhuurd". Geen namen.
+            type: string
 
   - name: fotos
     label: Foto's

@@ -4,27 +4,39 @@
   "afdelingen": [
     {
       "naam": "Bibipers",
-      "leeftijd": "6 tot 8 jaar."
+      "leeftijd": "6 tot 8 jaar",
+      "email": "",
+      "leiders": []
     },
     {
       "naam": "Speelclub",
-      "leeftijd": "8 tot 10 jaar"
+      "leeftijd": "8 tot 10 jaar",
+      "email": "",
+      "leiders": []
     },
     {
       "naam": "Rakwi's",
-      "leeftijd": "10 tot 12 jaar"
+      "leeftijd": "10 tot 12 jaar",
+      "email": "",
+      "leiders": []
     },
     {
       "naam": "Tito's",
-      "leeftijd": "12 tot 14 jaar"
+      "leeftijd": "12 tot 14 jaar",
+      "email": "",
+      "leiders": []
     },
     {
       "naam": "Keti's",
-      "leeftijd": "14 tot 16 jaar"
+      "leeftijd": "14 tot 16 jaar",
+      "email": "",
+      "leiders": []
     },
     {
       "naam": "Aspi's",
-      "leeftijd": "16 tot 18 jaar"
+      "leeftijd": "16 tot 18 jaar",
+      "email": "",
+      "leiders": []
     }
   ],
   "wanneer": "<p>Elke zondag staan we paraat voor een namiddag vol spel en plezier van <strong>14u00 tot 17u00</strong>. Vanaf <strong>14u45</strong> is er toezicht voorzien door onze leiding.</p><p>Tijdens de schoolvakanties nemen we even pauze en gaat de Chiro niet door. Zijn er andere uitzonderingen of speciale activiteiten? Houd dan zeker onze sociale media in de gaten!</p>",

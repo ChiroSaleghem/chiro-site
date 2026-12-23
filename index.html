@@ -14,9 +14,11 @@
   <script src="/menu.js" defer></script>
   <script src="/content.js" defer></script>
   <script src="/socials.js" defer></script>
+  <script src="/banner.js" defer></script>
 </head>
 <body data-content="/content/home.json">
   <header class="hero">
+    <div class="hero-slides" data-cms-list="banner" aria-hidden="true"></div>
     <div class="blob blob-1" aria-hidden="true"></div>
     <div class="blob blob-2" aria-hidden="true"></div>
   <nav class="nav" aria-label="Hoofdmenu">
@@ -37,6 +39,7 @@
       <p class="lead" data-cms="intro">Spelen, ravotten en vrienden maken. Onze nieuwe website is in de maak.</p>
       <a class="button" href="#ontdek">Ontdek onze Chiro</a>
     </div>
+    <img class="hero-sticker" src="/logo-saleghem.jpg" width="281" height="198" alt="Ons logo: Chiro Saleghem in witte druipletters, zoals op onze truien.">
   </header>
 
   <figure class="photo">
@@ -65,6 +68,16 @@
       </a>
     </div>
   </main>
+
+  <section class="section steun" aria-labelledby="steun-ons" data-cms-if="trooper">
+    <div class="steun-box">
+      <div>
+        <h2 id="steun-ons">Steun ons gratis via Trooper</h2>
+        <p data-cms="trooper_tekst">Koop je online, bv. bij bol, Booking of Coolblue? Start dan via onze Trooper-pagina. De winkel geeft een klein percentage aan onze Chiro, en jij betaalt niets extra.</p>
+      </div>
+      <a class="button" href="https://www.trooper.be/nl/trooperverenigingen/chirosaleghem" data-cms-href="trooper" rel="noopener" target="_blank">Naar onze Trooper-pagina</a>
+    </div>
+  </section>
 
   <section class="section socials" aria-labelledby="volg-ons">
     <h2 id="volg-ons">Volg ons</h2>

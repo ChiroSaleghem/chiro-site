@@ -1,5 +1,68 @@
 {
-  "intro": "Op zoek naar een plek voor je activiteit of weekend? Ons lokaal is te huur.",
-  "tekst": "<p>Voorwaarden en een aanvraagformulier volgen binnenkort.</p>",
-  "email": "Verhuur.chirosaleghem@gmail.com"
+  "intro": "Op zoek naar een plek voor je activiteit, feest of vergadering? Ons lokaal in het Leo Vercruyssen park is te huur.",
+  "tekst": "<p>Je huurt een gebouw met een keuken, sanitair, vier kleine lokalen en een groot lokaal, plus het park rond het lokaal en een speelweide met speeltuin op 200 meter. Bekijk hieronder wat er aanwezig is en welke data nog vrij zijn.</p>",
+  "email": "Verhuur.chirosaleghem@gmail.com",
+  "kerncijfers": [
+    {
+      "waarde": "40",
+      "label": "slaapplaatsen, met servies voor 40 personen"
+    },
+    {
+      "waarde": "5",
+      "label": "lokalen, van 10 tot 50 m²"
+    },
+    {
+      "waarde": "200 m",
+      "label": "naar de speelweide met speeltuin"
+    }
+  ],
+  "faciliteiten": [
+    "Keuken met alle kookgerei",
+    "Meerdere gasvuren (groot en klein)",
+    "Grote oven en microgolfoven",
+    "Koelkast met diepvriesvak",
+    "Borden, bestek, glazen en tassen voor 40 personen",
+    "2 toiletten, 2 urinoirs, 2 lavabo's en 1 douche",
+    "Groot lokaal van 50 m², volledig te verduisteren en op te delen met een valse wand",
+    "Vier kleinere lokalen (18, 15, 15 en 10 m²)",
+    "Biertafels en banken in elk lokaal, ook buiten te gebruiken",
+    "Krijtbord in het groot lokaal",
+    "Park rond het gebouw",
+    "Speelweide zo groot als een voetbalveld, met speeltuin, op 200 m wandelen"
+  ],
+  "buurt": [
+    {
+      "naam": "Saleghem-wandelroute",
+      "afstand": "7,8 km, start in Meerdonk",
+      "uitleg": "Rustige lus door de polders langs het Sint-Jacobsgat, de Panneweel en de Grote Saleghemgeul.",
+      "link": "https://www.routen.be/en/saleghem-hiking-route"
+    },
+    {
+      "naam": "Grote Saleghemgeul",
+      "afstand": "",
+      "uitleg": "De grootste kreek van de streek. In de winter rusten hier ganzen en eenden.",
+      "link": ""
+    },
+    {
+      "naam": "Panneweel",
+      "afstand": "",
+      "uitleg": "Ronde waterplas uit een oude dijkdoorbraak, met zeldzame planten en een natuurhuis.",
+      "link": ""
+    },
+    {
+      "naam": "IJshoeve De Boey",
+      "afstand": "Sint-Gillis-Waas",
+      "uitleg": "Hoeve-ijs met een vijftiental smaken, ideaal na een spelnamiddag.",
+      "link": ""
+    },
+    {
+      "naam": "Verdronken Land van Saeftinghe",
+      "afstand": "net over de grens",
+      "uitleg": "Groot schorrengebied aan de Westerschelde, met begeleide wandelingen.",
+      "link": ""
+    }
+  ],
+  "bezet": [],
+  "prijzen": "<ul><li><strong>Huurprijs en waarborg:</strong> stuur ons je aanvraag, dan krijg je de prijs en het contract voor jouw periode. Water, elektriciteit en gas zijn inbegrepen.</li><li><strong>Waarborg:</strong> te storten 14 dagen voor de huur. De huurovereenkomst geldt pas als de waarborg betaald is. Na de huur trekken we de huurprijs en de gebruikte afvalzakken af. Is er geen schade, dan storten we de rest terug.</li><li><strong>Afval:</strong> sorteer je zelf. Zakken voor restafval en PMD kan je bij ons kopen. Glas neem je mee of breng je naar de glascontainer in de Schoolstraat. Papier en karton bind je samen in de gang.</li><li><strong>Sleutels en uren:</strong> het aankomstuur spreek je vooraf af. Bij aankomst en vertrek krijg je een rondleiding. De dag na de huur moet het lokaal ten laatste om 13 uur vrij zijn.</li><li><strong>Weekend of kamp:</strong> de voorwaarden voor verhuur met overnachting volgen binnenkort.</li></ul><p>Verhuur aan leidingsgroepen is niet gegarandeerd: die aanvragen bespreken we op onze wekelijkse vergadering.</p>",
+  "regels": "<ul><li>Laat het lokaal en de omgeving proper achter: kuisen bij vertrek (materiaal is aanwezig) en al het afval van de terreinen opruimen.</li><li>Ga zuinig om met energie: doof de lichten en zet de verwarming af in lokalen die je niet gebruikt. Sluit bij vertrek alles af.</li><li>Binnen roken is absoluut verboden.</li><li>Respecteer de buren: geen lawaai tussen 22 en 8 uur, geen buitenactiviteiten na 22 uur, geen verkoopacties of ruiltochten in de buurt. De tuinen rond het park zijn privé.</li><li>Geen balspelen in het park die de ramen van de kerk of het lokaal in gevaar brengen.</li><li>Bescherm de bomen en beelden in het park: geen spijkers, niet klimmen.</li><li>Geen vuur (ook geen vuurkorven) en geen putten graven.</li><li>Geen auto's op het terrein of het gras. Parkeren kan aan de kerk. Laden en lossen mag.</li><li>Een nachtspel of dropping vraag je aan bij de gemeente en meld je bij de politie.</li><li>Geen huisdieren.</li><li>Niets ophangen of kleven op muren, ramen of deuren, en er niet op schrijven. Affiches kunnen buiten, tekenen kan op het krijtbord.</li><li>Niets op de radiatoren of vensterbanken zetten. Gebruik alleen de deuren, nooit de ramen. Sluit 's nachts en bij vertrek de grendels van alle ramen.</li><li>Biertafels en banken zet je terug zoals je ze vond, en bij regen en 's nachts binnen.</li><li>De bovenverdieping en drie ruimtes op het gelijkvloers zijn niet toegankelijk.</li></ul><p>Schade of inbreuken (tot twee weken na de huur vastgesteld) houden we in van de waarborg volgens het boetesysteem in het contract.</p>"
 }
