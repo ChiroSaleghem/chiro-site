@@ -4,15 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Verhuur | Chiro Saleghem Meerdonk</title>
-  <meta name="description" content="Ons lokaal huren bij Chiro Saleghem Meerdonk.">
+  <meta name="description" content="Ons Chirolokaal in Meerdonk huren: capaciteit, wat er aanwezig is, wat er in de buurt te doen is en een agenda met vrije data.">
   <meta property="og:title" content="Verhuur | Chiro Saleghem Meerdonk">
   <meta property="og:description" content="Ons lokaal huren bij Chiro Saleghem Meerdonk.">
   <meta property="og:image" content="https://www.chirosaleghem.be/lokaal.jpg">
   <meta name="theme-color" content="#b3261e">
-  <link rel="icon" href="../logo_chiro.png">
+  <link rel="icon" href="/logo_chiro.png">
   <link rel="stylesheet" href="/style.css">
   <script src="/menu.js" defer></script>
   <script src="/content.js" defer></script>
+  <script src="/agenda.js" defer></script>
 </head>
 <body data-content="/content/verhuur.json">
   <header class="hero hero-small">
@@ -33,15 +34,91 @@
     <div class="hero-content">
       <p class="eyebrow">Verhuur</p>
       <h1>Ons lokaal huren</h1>
-      <p class="lead" data-cms="intro">Op zoek naar een plek voor je activiteit of weekend? Ons lokaal is te huur.</p>
+      <p class="lead" data-cms="intro">Op zoek naar een plek voor je activiteit, feest of vergadering? Ons lokaal in het Leo Vercruyssen park is te huur.</p>
     </div>
   </header>
 
   <main class="section">
     <div class="prose">
-      <div data-cms="tekst" data-cms-type="html"><p>Voorwaarden en een aanvraagformulier volgen binnenkort.</p></div>
-      <p>U kan ons bereiken op <span data-cms="email" data-cms-type="email"><a href="mailto:Verhuur.chirosaleghem@gmail.com">Verhuur.chirosaleghem@gmail.com</a></span></p>
+      <div data-cms="tekst" data-cms-type="html"><p>Bekijk hieronder wat er in het lokaal aanwezig is en welke data nog vrij zijn. Prijzen en voorwaarden sturen we je graag door na je aanvraag.</p></div>
     </div>
+
+    <ul class="facts" data-cms-list="kerncijfers" hidden data-cms-if="kerncijfers"></ul>
+
+    <div class="verhuur-grid">
+      <section aria-labelledby="h-faciliteiten">
+        <h2 id="h-faciliteiten">Wat is er aanwezig?</h2>
+        <ul class="checklist" data-cms-list="faciliteiten"></ul>
+        <p class="todo" data-cms-empty="faciliteiten">De lijst met wat er in het lokaal aanwezig is, volgt binnenkort.</p>
+      </section>
+      <section aria-labelledby="h-ligging">
+        <h2 id="h-ligging">Ligging</h2>
+        <p>Ons lokaal ligt in het Leo Vercruyssen park, midden in Meerdonk.</p>
+        <p class="address">Meerdonkdorp 16<br>9170 Meerdonk<br>
+          <a href="https://www.openstreetmap.org/search?query=Meerdonkdorp%2016%2C%209170%20Meerdonk" rel="noopener" target="_blank">Bekijk op de kaart</a></p>
+      </section>
+    </div>
+
+    <div class="verhuur-grid">
+      <section aria-labelledby="h-prijzen">
+        <h2 id="h-prijzen">Praktisch</h2>
+        <div class="prose" data-cms="prijzen" data-cms-type="html"><p>Stuur ons je aanvraag, dan krijg je de prijs en het contract voor jouw periode.</p></div>
+      </section>
+      <section aria-labelledby="h-regels">
+        <h2 id="h-regels">Huisregels</h2>
+        <div class="prose regels" data-cms="regels" data-cms-type="html"><p>De huisregels krijg je samen met het contract.</p></div>
+      </section>
+    </div>
+
+    <section aria-labelledby="h-buurt" hidden data-cms-if="buurt">
+      <h2 id="h-buurt">In de buurt</h2>
+      <ul class="cards buurt" data-cms-list="buurt"></ul>
+    </section>
+
+    <section aria-labelledby="h-agenda">
+      <h2 id="h-agenda">Beschikbaarheid</h2>
+      <p class="agenda-uitleg">Klik op je aankomstdag en daarna op je vertrekdag. Je keuze komt vanzelf in het formulier eronder.</p>
+      <div class="agenda" data-agenda>
+        <div class="agenda-bar">
+          <button class="agenda-prev" type="button" aria-label="Vorige maand">&#8249;</button>
+          <h3 class="agenda-title" aria-live="polite">&nbsp;</h3>
+          <button class="agenda-next" type="button" aria-label="Volgende maand">&#8250;</button>
+        </div>
+        <div class="agenda-grid"></div>
+        <ul class="agenda-legend" aria-hidden="true">
+          <li><span class="dot dot-free"></span>Vrij</li>
+          <li><span class="dot dot-busy"></span>Bezet</li>
+          <li><span class="dot dot-sel"></span>Jouw keuze</li>
+        </ul>
+        <p class="agenda-status" role="status"></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-aanvraag">
+      <h2 id="h-aanvraag">Aanvraag</h2>
+      <form class="aanvraag" data-aanvraag data-email="Verhuur.chirosaleghem@gmail.com">
+        <label>Naam<input name="naam" required autocomplete="name"></label>
+        <label>Groep of organisatie<input name="groep" autocomplete="organization"></label>
+        <label>Telefoon<input name="telefoon" type="tel" autocomplete="tel"></label>
+        <label>Aantal personen<input name="personen" type="number" min="1" inputmode="numeric" required></label>
+        <label>Aankomst<input name="van" type="date" required></label>
+        <label>Vertrek<input name="tot" type="date"></label>
+        <label class="wide">Soort verhuur
+          <select name="soort">
+            <option>Weekend of kamp met overnachting</option>
+            <option>Dagactiviteit zonder overnachting</option>
+            <option>Iets anders (zie bericht)</option>
+          </select>
+        </label>
+        <label class="wide">Bericht<textarea name="bericht" rows="4" placeholder="Wie zijn jullie en wat willen jullie doen?"></textarea></label>
+        <p class="aanvraag-fout wide" role="alert"></p>
+        <div class="wide">
+          <button class="button button-red" type="submit">Aanvraag mailen</button>
+          <p class="aanvraag-na" hidden>Je mailprogramma opent met een ingevulde mail. Verstuur die mail om je aanvraag door te geven. We laten zo snel mogelijk iets weten.</p>
+        </div>
+      </form>
+      <p>Lukt het formulier niet? Mail ons dan rechtstreeks op <span data-cms="email" data-cms-type="email"><a href="mailto:Verhuur.chirosaleghem@gmail.com">Verhuur.chirosaleghem@gmail.com</a></span>.</p>
+    </section>
   </main>
 
   <footer class="footer">
